@@ -26,6 +26,7 @@ This project analyzes customer shopping behavior using Python, PostgreSQL, SQL, 
 
 ## Dashboard
 Interactive dashboard created using Power BI.
+
 ## Dashboard Preview
 
 ![Dashboard](dashboard.png)
