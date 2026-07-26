@@ -27,10 +27,6 @@ This project analyzes customer shopping behavior using Python, PostgreSQL, SQL, 
 ## Dashboard
 Interactive dashboard created using Power BI.
 
-## Dashboard Preview
-
-![Dashboard](dashboard.png)
-
 ## Key Insights
 - Revenue varies across customer segments.
 - Subscription status influences customer spending.
